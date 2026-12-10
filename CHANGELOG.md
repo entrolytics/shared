@@ -5,6 +5,10 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Fixed
+
+- 3.2.3 was never available on npm (the registry refused the upload); this release carries the same changes.
+
 ## [3.2.3] - 2026-12-10
 
 ### Changed
